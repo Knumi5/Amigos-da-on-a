@@ -1,6 +1,3 @@
-# 🐆 Amigos da Onça  
-Centralização e análise de dados de campo
-
 ## Introdução
 
 - **Projeto:** Amigos da Onça  
@@ -135,7 +132,7 @@ O público-alvo é composto por profissionais envolvidos diretamente na conserva
 
 A onça-pintada está em risco de extinção no Brasil devido à perda de habitat, caça ilegal e redução de presas naturais.
 
-- Menos de 300 indivíduos restantes na Mata Atlântica  
+- Menos de 300 onças restantes na Mata Atlântica  
   https://oeco.org.br/salada-verde/mata-atlantica-tem-menos-de-300-oncas-pintadas/
 
 - Redução de presas aumenta risco de extinção  
